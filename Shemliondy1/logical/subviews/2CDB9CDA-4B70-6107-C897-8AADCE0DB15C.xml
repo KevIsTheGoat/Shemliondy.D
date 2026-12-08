@@ -18,5 +18,9 @@
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
 <bounds x="40" y="58" width="443" height="200"/>
 </OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="37ABFDC3-2428-D19B-FAE6-E6EE65177FAA" otype="Entity" vid="B3E3B1E9-D5E1-78BC-CEF9-713AE00298F6">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="606" y="112" width="240" height="184"/>
+</OView>
 </objectViews>
 </Diagram>
