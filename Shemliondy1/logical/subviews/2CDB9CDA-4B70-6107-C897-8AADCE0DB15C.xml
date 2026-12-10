@@ -30,6 +30,10 @@
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
 <bounds x="611" y="258" width="208" height="129"/>
 </OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="42DF79FD-2B0A-9E6F-2F71-310F04965413" otype="Entity" vid="0F66E710-5DDB-37F1-2065-02C89F8FB67E">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1087" y="257" width="170" height="164"/>
+</OView>
 <OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="E4DF064F-03F3-F2CF-6234-29C4A48C2362" otype="Entity" vid="3CFB7684-F840-A408-B907-4C090607A43F">
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
 <bounds x="872" y="72" width="197" height="149"/>
