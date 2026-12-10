@@ -84,9 +84,6 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
-<associations>
-<colAssociation fkAssociation="6C585B3F-E4EA-D47A-7425-3806B40F2ED3" referredColumn="4056618B-D1CF-47E2-22A3-129ED2380D58"/>
-</associations>
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
