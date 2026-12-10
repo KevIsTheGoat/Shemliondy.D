@@ -1,0 +1,61 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="13B7D173-58EC-EAF9-F2D7-53CDDFFF2228" name="STATIONS">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>42DF79FD-2B0A-9E6F-2F71-310F04965413</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="StationID" id="4056618B-D1CF-47E2-22A3-129ED2380D58">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>85E0E79A-1125-48F1-5FC2-73765E891343</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="StationName" id="8C117173-88A7-4130-6700-BD51BC7BB99F">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>130C1388-5FE7-F97E-3C09-CB675CD43176</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Location" id="3713474E-9767-E6E4-CB8C-471DFC99C086">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>0EC28B42-D3C3-2313-100B-F7AE6B4B2608</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="631BC4ED-E855-54E5-A572-13716018977E" name="STATIONS_PK">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>810F0751-144A-037A-4A17-2546FF3CF281</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4056618B-D1CF-47E2-22A3-129ED2380D58"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

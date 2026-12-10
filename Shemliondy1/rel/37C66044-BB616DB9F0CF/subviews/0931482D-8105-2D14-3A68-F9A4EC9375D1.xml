@@ -13,4 +13,122 @@
 <diagramColor>-1</diagramColor>
 <display>false</display>
 <notation>1</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="13B7D173-58EC-EAF9-F2D7-53CDDFFF2228" otype="Table" vid="B190431F-B98A-5EF1-EF86-05961B2A3D9B">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1087" y="257" width="170" height="164"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="2630AC2E-FFA2-8AD6-0407-8629EDB7A371" otype="Table" vid="DC491563-4448-28E0-965D-C2A9BBCD4952">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="722" y="299" width="204" height="124"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="3C224B1A-5CE0-2CC2-DFE4-7C5B7C85CDC0" otype="Table" vid="369896A2-DAC9-1DCF-4BD8-FDE984BCA73D">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="416" y="296" width="208" height="129"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="7A31A24A-2E45-B188-F734-27291986DE28" otype="Table" vid="DF64CC18-C691-008C-762A-217C642925A1">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="415" y="61" width="201" height="161"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="905FB09E-B400-5F1E-CE12-9E1E4F9DB3B2" otype="Table" vid="562C6EF2-803E-CCE8-C33A-C482124DBED0">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="40" y="58" width="246" height="167"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="CB3ACCDB-8015-B0E0-1423-6943E6D75F0B" otype="Table" vid="9A54FABA-8E5B-D651-F72F-7318060BF4F4">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="64" y="258" width="218" height="168"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="D3323F15-09BC-2A3F-9D46-2F5A0D70CFE4" otype="Table" vid="8192A59D-6778-802F-03F3-EAF20B146391">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="723" y="54" width="197" height="149"/>
+</OView>
+</objectViews>
+<connectors>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="195F8C81-02A4-E91A-C48B-FD0571E0AA21" otype="FKIndexAssociation" vid_source="9A54FABA-8E5B-D651-F72F-7318060BF4F4" vid_target="DF64CC18-C691-008C-762A-217C642925A1">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="282" y="310"/>
+<point x="368" y="310"/>
+<point x="365" y="86"/>
+<point x="415" y="86"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="3A8C8BD9-0ADE-FF7B-3037-FC403EEA0DB7" otype="FKIndexAssociation" vid_source="369896A2-DAC9-1DCF-4BD8-FDE984BCA73D" vid_target="DF64CC18-C691-008C-762A-217C642925A1">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="624" y="317"/>
+<point x="639" y="317"/>
+<point x="637" y="149"/>
+<point x="616" y="149"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="6C585B3F-E4EA-D47A-7425-3806B40F2ED3" otype="FKIndexAssociation" vid_source="B190431F-B98A-5EF1-EF86-05961B2A3D9B" vid_target="8192A59D-6778-802F-03F3-EAF20B146391">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1087" y="281"/>
+<point x="967" y="281"/>
+<point x="964" y="110"/>
+<point x="920" y="110"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="7080F185-33D4-E652-A74E-980477002F74" otype="FKIndexAssociation" vid_source="B190431F-B98A-5EF1-EF86-05961B2A3D9B" vid_target="8192A59D-6778-802F-03F3-EAF20B146391">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1087" y="281"/>
+<point x="966" y="281"/>
+<point x="965" y="92"/>
+<point x="920" y="92"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="7C115720-D307-69B1-946B-AD2149EAE68A" otype="FKIndexAssociation" vid_source="DF64CC18-C691-008C-762A-217C642925A1" vid_target="DC491563-4448-28E0-965D-C2A9BBCD4952">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="616" y="112"/>
+<point x="671" y="112"/>
+<point x="673" y="338"/>
+<point x="722" y="338"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="87839E30-CC31-D5BC-0A3C-221E20FBAC17" otype="FKIndexAssociation" vid_source="562C6EF2-803E-CCE8-C33A-C482124DBED0" vid_target="9A54FABA-8E5B-D651-F72F-7318060BF4F4">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="286" y="145"/>
+<point x="297" y="145"/>
+<point x="297" y="290"/>
+<point x="282" y="290"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="9F23EC82-6DDB-6F36-24B3-37590C046834" otype="FKIndexAssociation" vid_source="369896A2-DAC9-1DCF-4BD8-FDE984BCA73D" vid_target="9A54FABA-8E5B-D651-F72F-7318060BF4F4">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="416" y="321"/>
+<point x="282" y="320"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="A1E6D752-251F-1975-9C64-0509E2E8A3F1" otype="FKIndexAssociation" vid_source="DF64CC18-C691-008C-762A-217C642925A1" vid_target="369896A2-DAC9-1DCF-4BD8-FDE984BCA73D">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="616" y="82"/>
+<point x="637" y="82"/>
+<point x="639" y="336"/>
+<point x="624" y="336"/>
+</points>
+</Connector>
+</connectors>
 </Diagram>

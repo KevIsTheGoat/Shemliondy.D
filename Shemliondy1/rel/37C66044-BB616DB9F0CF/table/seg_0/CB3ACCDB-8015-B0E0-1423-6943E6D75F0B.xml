@@ -1,0 +1,164 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="CB3ACCDB-8015-B0E0-1423-6943E6D75F0B" name="BOOKINGS">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>37ABFDC3-2428-D19B-FAE6-E6EE65177FAA</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="BookingID" id="7E2A9E62-BE07-DA90-D96A-4D61D2B527B2">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>4AF8F969-CF47-B061-0DC3-3F7EED44D269</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="UserID" id="5CB6C7CC-A847-E750-DBE9-A33E17E23C4A">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>28747655-5C39-78FB-8131-FD920D453C18</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TrainID" id="E6118313-C0A1-D5E1-8EA2-5E49A77EE1FC">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>1378C5E0-7E00-D5B6-3A6F-45CBF843EC2D</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ScheduleID" id="C018B7FB-63F9-A5AD-B179-0EDC41BBA6E8">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>4179E342-E663-A0C9-7C03-2E0C859393EB</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="BookingStatus" id="A6911D12-5538-8D45-F665-5687CCAFAC81">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>0D0551AB-8533-8919-3C26-C5B38F4D129C</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="BookingDate" id="6F065FE3-89D4-0A85-CCB9-00A6D4E45070">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>3D698AC7-934C-3117-38A2-F3F8B52290C9</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TotalAmount" id="A7BBA86F-0C9F-57F3-368B-C821C5D0CEE3">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>D1906EB0-E101-E580-0484-6BE009FF9CFB</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>10</dataTypeScale>
+<ownDataTypeParameters>,10,10</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="USERS_UserID" id="4BE3314C-3EF5-395E-987D-19B5C5313359">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>A79AC46B-A0F7-E7DA-C96C-5AD377F8E263</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="87839E30-CC31-D5BC-0A3C-221E20FBAC17" referredColumn="79481F40-2569-DE9D-D596-2A9453413A95"/>
+</associations>
+</Column>
+<Column name="SCHEDULES_ScheduleID" id="6C3D137B-C589-D304-7F9D-9D4252DD6E81">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>3D76F0E0-702C-EB39-D407-4570E41D5B57</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9F23EC82-6DDB-6F36-24B3-37590C046834" referredColumn="430C724E-FAAC-46FB-FAB0-32B73926969A"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="1E601DD9-310A-E1E1-F8FD-134C4116405C" name="BOOKINGS_PK">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>AF78D46A-848C-F3AA-FAEE-BFAE033847B6</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7E2A9E62-BE07-DA90-D96A-4D61D2B527B2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0C2760EE-6A0A-7FD9-C518-6955DC2E7468" name="BOOKINGS_USERS_FK">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>CDE4B270-BD5A-0703-DA85-D6A21BCD5934</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4BE3314C-3EF5-395E-987D-19B5C5313359"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5EBA7BB6-94B6-2AE1-2D9D-CC8526F8A950" name="BOOKINGS_SCHEDULES_FK">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>E8AB6F26-AFA1-66B9-4CA5-2738D41388EE</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6C3D137B-C589-D304-7F9D-9D4252DD6E81"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

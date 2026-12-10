@@ -1,0 +1,111 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2630AC2E-FFA2-8AD6-0407-8629EDB7A371" name="SEATS">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>96032946-D85A-4A25-A1F3-18F83442AA65</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="SeatID" id="80681195-83AD-89C3-E3A2-480A4C9200F2">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>CC8535A6-D8C5-CDA0-803A-4641CFAEBC8B</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TrainID" id="ACDB9085-2AA8-D96D-1111-7E8BB0C78175">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>49BAF438-BB37-8B99-85C9-9462FE5E3D9C</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="SeatNumber" id="E76E32E6-591C-27E4-413D-6A4F68676EA6">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>F21174A8-8F23-0938-1514-B3AE9B45C0A5</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ClassType" id="C3ED0B5C-4EE0-0380-5BD1-4EAF7BFA4518">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>5ABEC5AE-199B-034E-BDC6-B5FCAF0C52A3</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="AvailabilityStatus" id="5498AE1D-72A1-E309-C9BE-24D0FD2C4A56">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>A4A7308B-6787-5DA1-B52D-C8EC9E18AFA4</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TRAINS_TrainID" id="1E577817-54D2-2242-9094-F23231C554FF">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>0FB05116-F5A5-FC39-612A-CB3D80AA2550</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7C115720-D307-69B1-946B-AD2149EAE68A" referredColumn="3186C18C-37E4-7AE4-6292-5832494C0939"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="56390F98-0CC7-0D11-CD12-C3A02852B8FB" name="SEATS_PK">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>FF7FF1B6-33DE-0876-F8B3-B266FD82E64D</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="80681195-83AD-89C3-E3A2-480A4C9200F2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="40E3F7E7-DE55-6C30-FCDB-19B02AEAA115" name="SEATS_TRAINS_FK">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>DF6373FB-BFEE-7921-2763-7C168C2F36B4</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1E577817-54D2-2242-9094-F23231C554FF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

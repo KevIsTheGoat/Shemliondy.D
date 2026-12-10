@@ -1,0 +1,138 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="7A31A24A-2E45-B188-F734-27291986DE28" name="TRAINS">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>369DB837-32FD-6A78-3A6B-2D8533956947</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="TrainID" id="3186C18C-37E4-7AE4-6292-5832494C0939">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>611FFE9E-9812-818F-2D0B-FC2827202179</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TrainNumber" id="37670474-9527-FE69-F149-81F65289D68B">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>342DCC2C-D094-D1F3-4866-93D280A2EF76</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TrainName" id="AA23ECBE-E4C3-3C4F-E5DB-454A18C1A9AC">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>F3E33A78-C985-CA45-D829-653C6D90B6A5</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RouteID" id="CE018A0B-4C1E-EBCD-9E2A-2970D7D43B68">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>05596012-D958-6FB7-388D-3BE3E705F834</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ScheduleID" id="70E0A1C5-47AE-8985-6AD4-3B45133A9D21">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>0E6C7AA6-E8AB-7AC2-9BC3-4A6772171BE1</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="BOOKINGS_BookingID" id="233ED0BC-8464-3EF5-14A9-12CCD831DDB4">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>3095DC64-A2F0-B197-C28F-CFEB500B6CFF</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="195F8C81-02A4-E91A-C48B-FD0571E0AA21" referredColumn="7E2A9E62-BE07-DA90-D96A-4D61D2B527B2"/>
+</associations>
+</Column>
+<Column name="SCHEDULES_ScheduleID" id="06427544-3C33-894B-D5A7-8393934E8F7C">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>53B052FC-EE06-6C2A-49B2-E840F1E92EFB</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3A8C8BD9-0ADE-FF7B-3037-FC403EEA0DB7" referredColumn="430C724E-FAAC-46FB-FAB0-32B73926969A"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="63D64EBB-8D4D-A595-798C-87C524B84016" name="TRAINS_PK">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>EF53B155-C57A-AEE5-636D-DFAAFFB2DD2E</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3186C18C-37E4-7AE4-6292-5832494C0939"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5C8934B8-8FA8-6456-11F5-AFEA1D49DD0B" name="TRAINS_BOOKINGS_FK">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>C07A9EB1-9F59-2142-6E52-0C2D5107079D</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="233ED0BC-8464-3EF5-14A9-12CCD831DDB4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4244F443-F08D-5FA3-B578-9696052F932C" name="TRAINS_SCHEDULES_FK">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>3849D288-D39B-11D4-78E9-295A70BE64E7</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="06427544-3C33-894B-D5A7-8393934E8F7C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

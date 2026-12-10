@@ -1,0 +1,109 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3C224B1A-5CE0-2CC2-DFE4-7C5B7C85CDC0" name="SCHEDULES">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>3879096A-DA45-8B1A-A817-9422309D2B1D</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ScheduleID" id="430C724E-FAAC-46FB-FAB0-32B73926969A">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>33AB7D0D-2D46-7AFA-A4E3-09CD66D26BFA</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TrainID" id="3B978189-D2C4-5414-14F9-4E197FFC3431">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>904A94D4-6AD7-015D-5998-EE0B8D3626FA</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DepartureTime" id="027BBA32-452D-4BA5-A232-C6067A2BB3AC">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>5660CEFB-7378-73D7-BD3E-87B080A3FCA5</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT014</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ArrivalTime" id="DE0DCC4B-1769-73E5-D291-4F0482AA6EB8">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>BEF1D9C1-6C8B-5C21-3859-2C4FA62AFB46</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT014</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DaysOfOperation" id="4DADF6F3-1657-67E5-6FAD-823FBB89922F">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>96155879-71E8-1A33-FD0A-DD4CE8B91584</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TRAINS_TrainID" id="AC3F7E50-A9BF-67CB-C046-B740BFA72A74">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>C292826D-66B3-FA65-CB48-9AB401BF5BC0</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A1E6D752-251F-1975-9C64-0509E2E8A3F1" referredColumn="3186C18C-37E4-7AE4-6292-5832494C0939"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="156D7F53-BC6A-A6C4-1772-D0B13F33248C" name="SCHEDULES_PK">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>81364ABB-3E31-B141-6FC5-7DB209AA01C1</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="430C724E-FAAC-46FB-FAB0-32B73926969A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A3D20454-3708-2D6F-2ACE-97412EB724F3" name="SCHEDULES_TRAINS_FK">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<generatorID>0899C2E3-31A7-64BF-71BA-819290D364E6</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AC3F7E50-A9BF-67CB-C046-B740BFA72A74"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
