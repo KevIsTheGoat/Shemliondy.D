@@ -36,7 +36,6 @@
 <createdTime>2026-12-10 18:25:05 UTC</createdTime>
 <generatorID>A8559D93-85C9-83F6-048C-52A5C2354CF5</generatorID>
 <ownerDesignName>Shemliondy1</ownerDesignName>
-<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT011</logicalDatatype>
@@ -69,11 +68,12 @@
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
 <colAssociation fkAssociation="7080F185-33D4-E652-A74E-980477002F74" referredColumn="4056618B-D1CF-47E2-22A3-129ED2380D58"/>
+<colAssociation fkAssociation="6C585B3F-E4EA-D47A-7425-3806B40F2ED3" referredColumn="4056618B-D1CF-47E2-22A3-129ED2380D58"/>
 </associations>
 </Column>
 <Column name="STATIONS_StationID2" id="615F7A0E-42D2-175C-3221-69BB4BDB7A84">
-<createdBy>0619114639</createdBy>
-<createdTime>2026-12-10 18:25:05 UTC</createdTime>
+<createdBy>0614010433</createdBy>
+<createdTime>2026-12-10 18:40:35 UTC</createdTime>
 <generatorID>ECDAB208-F85F-2B44-849E-98EC3494B87E</generatorID>
 <ownerDesignName>Shemliondy1</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
@@ -82,9 +82,6 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
-<associations>
-<colAssociation fkAssociation="6C585B3F-E4EA-D47A-7425-3806B40F2ED3" referredColumn="4056618B-D1CF-47E2-22A3-129ED2380D58"/>
-</associations>
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
@@ -119,7 +116,7 @@
 <indexState>Foreign Key</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="615F7A0E-42D2-175C-3221-69BB4BDB7A84"/>
+<colUsage columnID="97E96495-A917-7F05-EEB0-BB09B018A160"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>
