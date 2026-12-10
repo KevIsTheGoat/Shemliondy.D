@@ -79,20 +79,6 @@
 <dataTypeSize>255</dataTypeSize>
 <ownDataTypeParameters>255,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="TrainID1" id="EE7BB733-4C46-0B46-053F-D541EC530272">
-<createdBy>0614010433</createdBy>
-<createdTime>2026-12-10 17:57:28 UTC</createdTime>
-<generatorID>59D6F7D1-AC93-2EE3-9692-549D6BA80C03</generatorID>
-<ownerDesignName>Shemliondy1</ownerDesignName>
-<engineerTo>
-<item key="37C66044-2095-8DA9-E016-BB616DB9F0CF" value="true"/>
-</engineerTo>
-<referedAttribute>611FFE9E-9812-818F-2D0B-FC2827202179</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
 <Attribute name="TrainID2" id="0FB05116-F5A5-FC39-612A-CB3D80AA2550">
 <createdBy>0619114639</createdBy>
 <createdTime>2026-12-10 18:16:41 UTC</createdTime>
