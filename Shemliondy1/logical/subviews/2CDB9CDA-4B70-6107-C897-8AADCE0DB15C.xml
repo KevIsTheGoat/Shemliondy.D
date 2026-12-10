@@ -20,7 +20,7 @@
 </OView>
 <OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="37ABFDC3-2428-D19B-FAE6-E6EE65177FAA" otype="Entity" vid="B3E3B1E9-D5E1-78BC-CEF9-713AE00298F6">
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
-<bounds x="320" y="62" width="218" height="168"/>
+<bounds x="41" y="265" width="218" height="168"/>
 </OView>
 </objectViews>
 </Diagram>
