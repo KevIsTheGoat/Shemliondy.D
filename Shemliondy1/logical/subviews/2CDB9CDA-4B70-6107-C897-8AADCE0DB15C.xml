@@ -77,15 +77,6 @@
 <point x="282" y="290"/>
 </points>
 </Connector>
-<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="D82BDFF1-5857-76E9-6B9B-4B8192962013" otype="Relation" vid_source="3CFB7684-F840-A408-B907-4C090607A43F" vid_target="F97C3824-9A9B-E028-BF0C-6B149E399FDB">
-<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
-<backgroundColor>-16777216</backgroundColor>
-<lineWidth>1</lineWidth>
-<points>
-<point x="723" y="147"/>
-<point x="616" y="147"/>
-</points>
-</Connector>
 <Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="E6CA327E-C037-EBA8-0CA4-0404298A94EB" otype="Relation" vid_source="0F66E710-5DDB-37F1-2065-02C89F8FB67E" vid_target="3CFB7684-F840-A408-B907-4C090607A43F">
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
 <backgroundColor>-16777216</backgroundColor>
