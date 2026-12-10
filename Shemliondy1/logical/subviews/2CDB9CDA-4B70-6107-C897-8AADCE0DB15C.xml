@@ -44,6 +44,28 @@
 </OView>
 </objectViews>
 <connectors>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="0899C2E3-31A7-64BF-71BA-819290D364E6" otype="Relation" vid_source="F97C3824-9A9B-E028-BF0C-6B149E399FDB" vid_target="C2FA1D30-1BF1-FA86-723D-50C5E24BB2CE">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="616" y="82"/>
+<point x="637" y="82"/>
+<point x="639" y="336"/>
+<point x="624" y="336"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="3849D288-D39B-11D4-78E9-295A70BE64E7" otype="Relation" vid_source="C2FA1D30-1BF1-FA86-723D-50C5E24BB2CE" vid_target="F97C3824-9A9B-E028-BF0C-6B149E399FDB">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="624" y="317"/>
+<point x="639" y="317"/>
+<point x="637" y="149"/>
+<point x="616" y="149"/>
+</points>
+</Connector>
 <Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="474448B9-379F-355A-087E-835C651A5770" otype="Relation" vid_source="0F66E710-5DDB-37F1-2065-02C89F8FB67E" vid_target="3CFB7684-F840-A408-B907-4C090607A43F">
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
 <backgroundColor>-16777216</backgroundColor>
@@ -77,6 +99,17 @@
 <point x="282" y="290"/>
 </points>
 </Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="DF6373FB-BFEE-7921-2763-7C168C2F36B4" otype="Relation" vid_source="F97C3824-9A9B-E028-BF0C-6B149E399FDB" vid_target="1B846191-F74A-939D-A66D-F8478E62DC06">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="616" y="112"/>
+<point x="671" y="112"/>
+<point x="673" y="338"/>
+<point x="722" y="338"/>
+</points>
+</Connector>
 <Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="E6CA327E-C037-EBA8-0CA4-0404298A94EB" otype="Relation" vid_source="0F66E710-5DDB-37F1-2065-02C89F8FB67E" vid_target="3CFB7684-F840-A408-B907-4C090607A43F">
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
 <backgroundColor>-16777216</backgroundColor>
@@ -93,8 +126,8 @@
 <backgroundColor>-16777216</backgroundColor>
 <lineWidth>1</lineWidth>
 <points>
-<point x="416" y="374"/>
-<point x="282" y="376"/>
+<point x="416" y="321"/>
+<point x="282" y="320"/>
 </points>
 </Connector>
 </connectors>
