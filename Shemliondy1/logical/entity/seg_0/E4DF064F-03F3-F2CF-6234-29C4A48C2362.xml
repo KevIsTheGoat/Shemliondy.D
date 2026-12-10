@@ -67,6 +67,34 @@
 <dataTypeScale>10</dataTypeScale>
 <ownDataTypeParameters>,10,10</ownDataTypeParameters>
 </Attribute>
+<Attribute name="StationID1" id="F45E4396-1144-A487-D717-699F4E89B120">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-12-10 18:04:42 UTC</createdTime>
+<generatorID>474448B9-379F-355A-087E-835C651A5770</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<engineerTo>
+<item key="37C66044-2095-8DA9-E016-BB616DB9F0CF" value="true"/>
+</engineerTo>
+<referedAttribute>85E0E79A-1125-48F1-5FC2-73765E891343</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="StationID2" id="ECDAB208-F85F-2B44-849E-98EC3494B87E">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-12-10 18:05:50 UTC</createdTime>
+<generatorID>E6CA327E-C037-EBA8-0CA4-0404298A94EB</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<engineerTo>
+<item key="37C66044-2095-8DA9-E016-BB616DB9F0CF" value="true"/>
+</engineerTo>
+<referedAttribute>85E0E79A-1125-48F1-5FC2-73765E891343</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="4EDD0AED-847B-89D4-DF5F-52673AF4EB82" name="Route PK">
