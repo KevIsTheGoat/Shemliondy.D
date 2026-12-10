@@ -41,6 +41,9 @@
 <logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6C585B3F-E4EA-D47A-7425-3806B40F2ED3" referredColumn="4056618B-D1CF-47E2-22A3-129ED2380D58"/>
+</associations>
 </Column>
 <Column name="Distance" id="90AFEAEB-E235-243D-1C4F-A8BB1BF7047B">
 <createdBy>0619114639</createdBy>
@@ -68,7 +71,6 @@
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
 <colAssociation fkAssociation="7080F185-33D4-E652-A74E-980477002F74" referredColumn="4056618B-D1CF-47E2-22A3-129ED2380D58"/>
-<colAssociation fkAssociation="6C585B3F-E4EA-D47A-7425-3806B40F2ED3" referredColumn="4056618B-D1CF-47E2-22A3-129ED2380D58"/>
 </associations>
 </Column>
 <Column name="STATIONS_StationID2" id="615F7A0E-42D2-175C-3221-69BB4BDB7A84">
@@ -82,6 +84,9 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6C585B3F-E4EA-D47A-7425-3806B40F2ED3" referredColumn="4056618B-D1CF-47E2-22A3-129ED2380D58"/>
+</associations>
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
@@ -116,7 +121,7 @@
 <indexState>Foreign Key</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="97E96495-A917-7F05-EEB0-BB09B018A160"/>
+<colUsage columnID="6498BEA5-7BC0-6EEF-140F-84E362BE7C15"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>
