@@ -67,9 +67,9 @@
 <dataTypeScale>10</dataTypeScale>
 <ownDataTypeParameters>,10,10</ownDataTypeParameters>
 </Attribute>
-<Attribute name="StationID1" id="F45E4396-1144-A487-D717-699F4E89B120">
-<createdBy>0614010433</createdBy>
-<createdTime>2026-12-10 18:04:42 UTC</createdTime>
+<Attribute name="StationID1" id="AF0C6C83-607D-D7AA-B4FB-4655FDE9DE6F">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:29:30 UTC</createdTime>
 <generatorID>474448B9-379F-355A-087E-835C651A5770</generatorID>
 <ownerDesignName>Shemliondy1</ownerDesignName>
 <engineerTo>
@@ -81,9 +81,9 @@
 <logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="StationID2" id="ECDAB208-F85F-2B44-849E-98EC3494B87E">
-<createdBy>0614010433</createdBy>
-<createdTime>2026-12-10 18:05:50 UTC</createdTime>
+<Attribute name="StationID2" id="F4425E8D-7C2D-6F95-CD61-E0BBCE51DCD8">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:29:30 UTC</createdTime>
 <generatorID>E6CA327E-C037-EBA8-0CA4-0404298A94EB</generatorID>
 <ownerDesignName>Shemliondy1</ownerDesignName>
 <engineerTo>
