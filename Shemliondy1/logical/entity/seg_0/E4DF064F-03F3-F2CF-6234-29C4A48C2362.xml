@@ -27,7 +27,7 @@
 <logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="SourceStationID" id="BA2F5E38-FF3F-6564-9F2F-A6F3078EF8AF">
+<Attribute name="StationID" id="BA2F5E38-FF3F-6564-9F2F-A6F3078EF8AF">
 <createdBy>0619114639</createdBy>
 <createdTime>2026-12-10 17:24:49 UTC</createdTime>
 <ownerDesignName>Shemliondy1</ownerDesignName>
@@ -60,7 +60,6 @@
 <engineerTo>
 <item key="37C66044-2095-8DA9-E016-BB616DB9F0CF" value="true"/>
 </engineerTo>
-<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT026</logicalDatatype>

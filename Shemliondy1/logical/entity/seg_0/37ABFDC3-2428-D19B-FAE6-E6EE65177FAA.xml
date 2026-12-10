@@ -108,6 +108,34 @@
 <dataTypeScale>10</dataTypeScale>
 <ownDataTypeParameters>,10,10</ownDataTypeParameters>
 </Attribute>
+<Attribute name="UserID1" id="A79AC46B-A0F7-E7DA-C96C-5AD377F8E263">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 17:40:30 UTC</createdTime>
+<generatorID>CDE4B270-BD5A-0703-DA85-D6A21BCD5934</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<engineerTo>
+<item key="37C66044-2095-8DA9-E016-BB616DB9F0CF" value="true"/>
+</engineerTo>
+<referedAttribute>F5A24110-5BDE-AD2C-788A-9A9820621D96</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ScheduleID1" id="3D76F0E0-702C-EB39-D407-4570E41D5B57">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 17:52:45 UTC</createdTime>
+<generatorID>E8AB6F26-AFA1-66B9-4CA5-2738D41388EE</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<engineerTo>
+<item key="37C66044-2095-8DA9-E016-BB616DB9F0CF" value="true"/>
+</engineerTo>
+<referedAttribute>33AB7D0D-2D46-7AFA-A4E3-09CD66D26BFA</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="AF78D46A-848C-F3AA-FAEE-BFAE033847B6" name="Booking PK">

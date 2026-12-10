@@ -80,6 +80,34 @@
 <logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="BookingID" id="3095DC64-A2F0-B197-C28F-CFEB500B6CFF">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 17:53:20 UTC</createdTime>
+<generatorID>C07A9EB1-9F59-2142-6E52-0C2D5107079D</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<engineerTo>
+<item key="37C66044-2095-8DA9-E016-BB616DB9F0CF" value="true"/>
+</engineerTo>
+<referedAttribute>4AF8F969-CF47-B061-0DC3-3F7EED44D269</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="RouteID1" id="03443F86-7054-6AEA-F141-70B115728CEE">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 17:57:02 UTC</createdTime>
+<generatorID>D82BDFF1-5857-76E9-6B9B-4B8192962013</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<engineerTo>
+<item key="37C66044-2095-8DA9-E016-BB616DB9F0CF" value="true"/>
+</engineerTo>
+<referedAttribute>A3B4D5FE-97F5-CAD2-290C-EB986BF1A0F6</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="EF53B155-C57A-AEE5-636D-DFAAFFB2DD2E" name="Train PK">
