@@ -1,0 +1,98 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="369DB837-32FD-6A78-3A6B-2D8533956947" name="Train">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 17:20:50 UTC</createdTime>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<engineerTo>
+<item key="37C66044-2095-8DA9-E016-BB616DB9F0CF" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="TrainID" id="611FFE9E-9812-818F-2D0B-FC2827202179">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 17:20:55 UTC</createdTime>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<engineerTo>
+<item key="37C66044-2095-8DA9-E016-BB616DB9F0CF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="TrainNumber" id="342DCC2C-D094-D1F3-4866-93D280A2EF76">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 17:20:55 UTC</createdTime>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<engineerTo>
+<item key="37C66044-2095-8DA9-E016-BB616DB9F0CF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="TrainName" id="F3E33A78-C985-CA45-D829-653C6D90B6A5">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 17:20:56 UTC</createdTime>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<engineerTo>
+<item key="37C66044-2095-8DA9-E016-BB616DB9F0CF" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="RouteID" id="05596012-D958-6FB7-388D-3BE3E705F834">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 17:20:56 UTC</createdTime>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<engineerTo>
+<item key="37C66044-2095-8DA9-E016-BB616DB9F0CF" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ScheduleID" id="0E6C7AA6-E8AB-7AC2-9BC3-4A6772171BE1">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 17:20:57 UTC</createdTime>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<engineerTo>
+<item key="37C66044-2095-8DA9-E016-BB616DB9F0CF" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="EF53B155-C57A-AEE5-636D-DFAAFFB2DD2E" name="Train PK">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 17:21:02 UTC</createdTime>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<engineerTo>
+<item key="37C66044-2095-8DA9-E016-BB616DB9F0CF" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>611FFE9E-9812-818F-2D0B-FC2827202179</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
