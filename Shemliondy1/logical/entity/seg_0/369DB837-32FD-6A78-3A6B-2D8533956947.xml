@@ -108,6 +108,20 @@
 <logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="ScheduleID1" id="A652CF22-435C-946E-6C31-6A61C3ECE808">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:09:39 UTC</createdTime>
+<generatorID>3849D288-D39B-11D4-78E9-295A70BE64E7</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<engineerTo>
+<item key="37C66044-2095-8DA9-E016-BB616DB9F0CF" value="true"/>
+</engineerTo>
+<referedAttribute>33AB7D0D-2D46-7AFA-A4E3-09CD66D26BFA</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="EF53B155-C57A-AEE5-636D-DFAAFFB2DD2E" name="Train PK">

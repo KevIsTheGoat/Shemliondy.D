@@ -77,6 +77,20 @@
 <dataTypeSize>255</dataTypeSize>
 <ownDataTypeParameters>255,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="TrainID1" id="2394A1ED-0BC3-9D1E-D3D0-63739D68DFCB">
+<createdBy>0619114639</createdBy>
+<createdTime>2026-12-10 18:07:34 UTC</createdTime>
+<generatorID>0899C2E3-31A7-64BF-71BA-819290D364E6</generatorID>
+<ownerDesignName>Shemliondy1</ownerDesignName>
+<engineerTo>
+<item key="37C66044-2095-8DA9-E016-BB616DB9F0CF" value="true"/>
+</engineerTo>
+<referedAttribute>611FFE9E-9812-818F-2D0B-FC2827202179</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="81364ABB-3E31-B141-6FC5-7DB209AA01C1" name="Schedule PK">
