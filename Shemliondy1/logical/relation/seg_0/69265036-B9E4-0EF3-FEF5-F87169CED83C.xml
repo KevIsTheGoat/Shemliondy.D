@@ -1,20 +1,20 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_12" directorySegmentName="seg_0" id="F64AACA8-591A-5115-616C-8DADEDA5154F">
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_13" directorySegmentName="seg_0" id="69265036-B9E4-0EF3-FEF5-F87169CED83C">
 <createdBy>0619114639</createdBy>
-<createdTime>2026-12-14 17:36:03 UTC</createdTime>
+<createdTime>2026-12-14 17:39:53 UTC</createdTime>
 <ownerDesignName>Shemliondy1</ownerDesignName>
 <engineerTo>
 <item key="37C66044-2095-8DA9-E016-BB616DB9F0CF" value="true"/>
 </engineerTo>
-<sourcePk>EF53B155-C57A-AEE5-636D-DFAAFFB2DD2E</sourcePk>
-<targetPk>4EDD0AED-847B-89D4-DF5F-52673AF4EB82</targetPk>
+<sourcePk>4EDD0AED-847B-89D4-DF5F-52673AF4EB82</sourcePk>
+<targetPk>EF53B155-C57A-AEE5-636D-DFAAFFB2DD2E</targetPk>
 <identifying>false</identifying>
 <optionalSource>false</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>
-<sourceEntity>369DB837-32FD-6A78-3A6B-2D8533956947</sourceEntity>
+<sourceEntity>E4DF064F-03F3-F2CF-6234-29C4A48C2362</sourceEntity>
 <targetCardinalityString>*</targetCardinalityString>
-<targetEntity>E4DF064F-03F3-F2CF-6234-29C4A48C2362</targetEntity>
+<targetEntity>369DB837-32FD-6A78-3A6B-2D8533956947</targetEntity>
 <transferable>true</transferable>
 <deleteRule>NO ACTION</deleteRule>
 </Relation>
