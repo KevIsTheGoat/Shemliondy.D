@@ -130,5 +130,16 @@
 <point x="282" y="320"/>
 </points>
 </Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="F64AACA8-591A-5115-616C-8DADEDA5154F" otype="Relation" vid_source="F97C3824-9A9B-E028-BF0C-6B149E399FDB" vid_target="3CFB7684-F840-A408-B907-4C090607A43F">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="616" y="133"/>
+<point x="685" y="133"/>
+<point x="686" y="79"/>
+<point x="723" y="79"/>
+</points>
+</Connector>
 </connectors>
 </Diagram>
