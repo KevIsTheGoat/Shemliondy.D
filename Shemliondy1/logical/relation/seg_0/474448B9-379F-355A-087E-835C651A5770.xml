@@ -9,6 +9,7 @@
 <sourcePk>810F0751-144A-037A-4A17-2546FF3CF281</sourcePk>
 <identifying>false</identifying>
 <nameOnSource>Has Stations</nameOnSource>
+<nameOnTarget>Gets Stations</nameOnTarget>
 <optionalSource>false</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>

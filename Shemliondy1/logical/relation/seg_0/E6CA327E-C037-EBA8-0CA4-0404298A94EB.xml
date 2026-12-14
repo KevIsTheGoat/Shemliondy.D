@@ -7,8 +7,9 @@
 <item key="37C66044-2095-8DA9-E016-BB616DB9F0CF" value="true"/>
 </engineerTo>
 <sourcePk>810F0751-144A-037A-4A17-2546FF3CF281</sourcePk>
-<targetPk>4EDD0AED-847B-89D4-DF5F-52673AF4EB82</targetPk>
 <identifying>false</identifying>
+<nameOnSource>has desination</nameOnSource>
+<nameOnTarget>Gets destination</nameOnTarget>
 <optionalSource>false</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>
